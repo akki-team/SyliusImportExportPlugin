@@ -5,17 +5,17 @@
     "license": "MIT",
     "require": {
         "php": "^8.2",
-        "sylius/sylius": "~2.0",
+        "sylius/sylius": "^2.0",
         "portphp/portphp": "^1.2",
         "queue-interop/queue-interop": "^0.6.2 || ^0.7 || ^0.8",
-        "symfony/stopwatch": "^6.4 || ^7.1"
+        "symfony/stopwatch": "^6.4 || ^7.1 || ^8.0"
     },
     "suggest": {
         "portphp/spreadsheet": "To support importing Excel and LibreOffice Calc files, use version ^1.1",
         "portphp/csv": "To support importing csv files, use version ^1.1",
-        "enqueue/enqueue-bundle" : "To help defining message queuing services",
-        "enqueue/redis" : "To support message queuing via redis",
-        "enqueue/sqs" : "To support message queuing via sqs"
+        "enqueue/enqueue-bundle": "To help defining message queuing services",
+        "enqueue/redis": "To support message queuing via redis",
+        "enqueue/sqs": "To support message queuing via sqs"
     },
     "require-dev": {
         "behat/behat": "^3.7",
@@ -66,7 +66,9 @@
         }
     },
     "autoload-dev": {
-        "classmap": ["tests/Application/Kernel.php"]
+        "classmap": [
+            "tests/Application/Kernel.php"
+        ]
     },
     "config": {
         "allow-plugins": {
